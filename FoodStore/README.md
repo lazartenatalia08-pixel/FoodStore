@@ -94,7 +94,7 @@ src/
 
 Link del video:
 
-PEGAR_AQUI_LINK_DEL_VIDEO
+https://drive.google.com/file/d/10tKY-xOsr5kIP0fMKxxOBVLVCxKTfWX1/view?usp=drive_link
 
 ---
 
@@ -108,7 +108,7 @@ PEGAR_AQUI_LINK_DEL_PDF
 
 ## Autor
 
-Natalia
+Natalia Lazarte
 
 Trabajo Práctico Integrador - Programación 2
 
